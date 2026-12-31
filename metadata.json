@@ -1,0 +1,6 @@
+{
+  "name": "FastestPDF",
+  "description": "Ultra-fast, 100% private in-browser PDF and image tools. Convert images to PDF, compress images to exact KB targets, merge PDFs, and resize or convert formats locally with zero uploads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
